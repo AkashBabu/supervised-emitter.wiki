@@ -1,6 +1,6 @@
 
 ## For those who are keen on knowing the major differences between this library and redux
-First and foremost important thing to note is that this library does NO STATE MANAGEMENT, but gives you the posiblity to do so.
+First and foremost important thing to note is that this library does NO STATE MANAGEMENT, but gives you the possibility to do so.
 
 So the below comparison is mostly with reducers.
 - Boilerplate for using redux in react is huge and also the injection mechanism is inevitable, but SE doesn't need any of it (even for code splitting!!).
